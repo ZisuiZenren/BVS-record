@@ -1,0 +1,87 @@
+hebin_icon = {
+	is_shown = {
+		is_ai = no
+	}
+	when_taken = {
+		every_state = {
+			every_scope_pop = {
+				if = { 
+					limit = {
+						culture = {
+                			has_discrimination_trait_group = heritage_group_african 
+                    		NOT = {
+                    			has_discrimination_trait = heritage_african_diaspora
+								has_discrimination_trait = heritage_abyssinian
+                    		}
+            			}
+					}
+					change_pop_culture = { 
+                	target = cu:lacustrine_bantu 
+                	value = 1 
+            		}
+				}
+				else_if = { 
+					limit = {
+						culture = {
+                			has_discrimination_trait = heritage_siberian
+                    		}
+            			}
+					change_pop_culture = { 
+                	target = cu:siberian 
+                	value = 1 
+            		}
+				}
+				else_if = { 
+					limit = {
+						culture = {
+                			has_discrimination_trait_group = heritage_group_indigenous_american
+                    		}
+            			}
+					change_pop_culture = { 
+                	target = cu:cherokee 
+                	value = 1 
+            		}
+				}
+				else_if = { 
+					limit = {
+						culture = {
+                			has_discrimination_trait_group = heritage_group_south_asian 
+                    		NOT = {
+                    			has_discrimination_trait = heritage_deccani
+								has_discrimination_trait = heritage_carnatic
+								has_discrimination_trait = heritage_central
+								has_discrimination_trait = heritage_insular
+                    		}
+            			}
+					}
+					change_pop_culture = { 
+                	target = cu:hindustani 
+                	value = 1 
+            		}
+				}
+				else_if = { 
+					limit = {
+						culture = {
+                			has_discrimination_trait_group = heritage_group_south_asian 
+            			}
+					}
+					change_pop_culture = { 
+                	target = cu:deccani 
+                	value = 1 
+            		}
+				}
+				else_if = { 
+					limit = {
+						culture = {
+                    		has_discrimination_trait_group = heritage_group_indigenous_oceanic
+            			}
+					}
+					change_pop_culture = { 
+                	target = cu:aborigine
+                	value = 1 
+            		}
+				}
+			}
+		}
+	}
+}

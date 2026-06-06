@@ -1,0 +1,15 @@
+﻿state_trait_dayunhe = {
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+
+	modifier = {
+		state_infrastructure_add = 50
+	}
+}
+
+state_trait_huaihe = {
+	icon = "gfx/interface/icons/state_trait_icons/river.dds"
+
+	modifier = {
+		state_infrastructure_add = 30
+	}
+}

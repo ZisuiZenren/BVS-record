@@ -1,0 +1,75 @@
+﻿l_simp_chinese:
+ HUB_NAME_STATE_ANKARA_port: "锡诺普"
+ HUB_NAME_STATE_BAGHDAD_port: "名称"
+ HUB_NAME_STATE_BRANDENBURG_port: "罗斯托克"
+ HUB_NAME_STATE_DISTRICT_OF_COLUMBIA_mine: "坎伯兰"
+ HUB_NAME_STATE_DISTRICT_OF_COLUMBIA_wood: "弗雷德里克"
+ HUB_NAME_STATE_ILE_DE_FRANCE_port: "勒阿弗尔"
+ HUB_NAME_STATE_NEW_CASTILE_port: "桑坦德"
+ HUB_NAME_STATE_PUERTO_RICO_mine: "金斯敦"
+ HUB_NAME_STATE_WESTERN_SERBIA_port: "卡塔罗"
+
+ state_trait_dayunhe: "大运河"
+ state_trait_huaihe: "淮河"
+
+ hebin_icon: "合并人群"
+ hebin_icon_desc: "合并相近的文化，尤其是原住民，如果不使用不要把鼠标放在按钮上。"
+
+
+ STATE_WEST_GALICIA: "加利西亚"
+ STATE_WESTERN_SERBIA: "塞尔维亚"
+
+ STATE_LANGUEDOC: "奥克西塔尼大区"
+ STATE_PROVENCE: "普罗旺斯-阿尔卑斯大区"
+ STATE_POITOU: "中央大区"
+ STATE_BURGUNDY: "勃艮第-弗朗什孔泰大区"
+ STATE_CHAMPAGNE: "大东区"
+ STATE_AQUITAINE: "阿基坦大区"
+ STATE_ILE_DE_FRANCE: "上法兰西大区"
+ 
+ STATE_WURTTEMBERG: "巴登-符腾堡"
+ STATE_SAXONY: "萨克森-安哈尔特"
+ STATE_HESSE: "黑森-威斯特法伦"
+ STATE_LOWER_SILESIA: "西里西亚"
+
+ STATE_HOME_COUNTIES: "西南区与大伦敦"
+ STATE_LANCASHIRE: "北区和约克郡"
+ STATE_LEINSTER: "爱尔兰"
+ STATE_LOWLANDS: "苏格兰"
+
+ STATE_EASTERN_NORWAY: "挪威南部"
+ STATE_WEST_SWITZERLAND: "瑞士"
+ STATE_RIGA: "拉脱维亚"
+ STATE_TALINN: "爱沙尼亚"
+ 
+ STATE_NEW_CASTILE: "卡斯蒂利亚"
+ STATE_BASQUE_COUNTRY: "纳瓦拉-阿拉贡"
+ STATE_UPPER_ANDALUSIA: "安达卢西亚"
+ STATE_ASTURIAS: "莱昂-加利西亚"
+
+ STATE_NORTH_ANGOLA: "安哥拉"
+ STATE_EASTERN_MALI: "马里"
+
+ STATE_EAST_BENGAL: "孟加拉"
+
+ STATE_KYUSHU: "九州-四国"
+ STATE_SUZHOU: "江浙"
+ STATE_JIANGSU: "江淮"
+ STATE_SOUTHERN_ANHUI: "安徽"
+ STATE_EASTERN_HUBEI: "湖北"
+ STATE_OUTER_MANCHURIA: "外东北"
+ STATE_SEOUL: "南朝鲜"
+ STATE_PYONGYANG: "北朝鲜"
+ STATE_TONKIN: "安南"
+ STATE_CENTRAL_JAVA: "爪哇"
+
+ STATE_CRETE: "爱琴海群岛"
+ STATE_ALEPPO: "叙利亚"
+
+ STATE_NORTH_DAKOTA: "达科他"
+ STATE_MASSACHUSETTS: "新英格兰"
+ STATE_SANTO_DOMINGO: "圣多明各"
+ STATE_NORTH_CAROLINA: "卡罗来纳"
+ STATE_CENTRAL_CUBA: "大安德列斯群岛"
+ STATE_PUERTO_RICO: "小安德列斯群岛"
+ STATE_HONDURAS: "中美洲"
